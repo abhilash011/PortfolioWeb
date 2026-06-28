@@ -5,9 +5,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  // Remove basePath if deploying to username.github.io (root)
-  // Add basePath: '/your-repo-name' if deploying to username.github.io/repo-name
-  // basePath: '/portfolio',
+  // Deployed to https://abhilash011.github.io/PortfolioWeb
+  basePath: '/PortfolioWeb',
+  assetPrefix: '/PortfolioWeb',
 };
 
 module.exports = nextConfig;
