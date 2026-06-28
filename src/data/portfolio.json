@@ -1,0 +1,357 @@
+{
+  "personal": {
+    "name": "Abhilash Mahamuni",
+    "firstName": "Abhilash",
+    "lastName": "Mahamuni",
+    "title": "Sr. Software Engineer",
+    "taglines": [
+      "Full Stack Developer",
+      "Microsoft Technologies Expert",
+      "DevOps Engineer",
+      ".NET & React Specialist"
+    ],
+    "email": "abhilashmahamuni011@gmail.com",
+    "phone": "+91 9370769969",
+    "phone2": "+91 8411836490",
+    "linkedin": "https://in.linkedin.com/in/abhilash011",
+    "github": "https://github.com/AbhilashMahamuni011",
+    "instagram": "https://www.instagram.com/abhilashm11/",
+    "whatsapp": "https://api.whatsapp.com/send?phone=+919370769969&text=Hey there!",
+    "cvUrl": "/assets/pdf/abhi-Cv.pdf",
+    "location": "Pune, Maharashtra, India",
+    "address": "203 D-Block, Abhiman Vishwa, Patil Nagar, Chikhali, Pune - 411062",
+    "nationality": "Indian",
+    "dob": "11th Feb 1997"
+  },
+  "about": {
+    "description": "Sr. Software Engineer with 4+ years of experience in Microsoft Technologies, currently working at Sthapatya Software Pvt. Ltd., Pune. Expert in analyzing information system needs, evaluating end-user requirements, and delivering custom enterprise solutions. Passionate about building secure, scalable, and high-performance applications.",
+    "longDescription": "I have in-depth experience establishing best practices and guidelines for selecting, developing, and implementing information systems within enterprises. My expertise spans C#.NET, ASP.NET Core MVC, ReactJS, SQL Server, and cloud platforms like AWS. I conduct security audits to prevent SQL injection, XSS, RBAC, and DDoS attacks. I love taking on new challenges in technology and business, and I believe in continuous learning and growth.",
+    "stats": [
+      { "label": "Experience", "value": "4+ Years" },
+      { "label": "Projects", "value": "48+" },
+      { "label": "Support", "value": "24/7" },
+      { "label": "Clients", "value": "15+" }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "icon": "💻",
+      "items": [
+        { "name": "HTML5", "level": "Advanced", "percent": 95 },
+        { "name": "CSS3 / SCSS", "level": "Advanced", "percent": 90 },
+        { "name": "JavaScript", "level": "Advanced", "percent": 92 },
+        { "name": "ReactJS", "level": "Advanced", "percent": 85 },
+        { "name": "Bootstrap", "level": "Intermediate", "percent": 80 },
+        { "name": "jQuery", "level": "Advanced", "percent": 88 }
+      ]
+    },
+    {
+      "category": "Backend",
+      "icon": "⚙️",
+      "items": [
+        { "name": "C#.NET", "level": "Advanced", "percent": 95 },
+        { "name": "ASP.NET Core MVC", "level": "Advanced", "percent": 92 },
+        { "name": "VB.NET", "level": "Advanced", "percent": 85 },
+        { "name": "Web API / WCF", "level": "Advanced", "percent": 90 },
+        { "name": "Python", "level": "Intermediate", "percent": 70 },
+        { "name": "PHP", "level": "Intermediate", "percent": 68 }
+      ]
+    },
+    {
+      "category": "Database",
+      "icon": "🗄️",
+      "items": [
+        { "name": "MS SQL Server 2019/2022", "level": "Advanced", "percent": 95 },
+        { "name": "MySQL", "level": "Intermediate", "percent": 75 },
+        { "name": "MongoDB", "level": "Intermediate", "percent": 65 },
+        { "name": "Entity Framework", "level": "Advanced", "percent": 88 },
+        { "name": "Stored Procedures", "level": "Advanced", "percent": 95 },
+        { "name": "Firebase", "level": "Intermediate", "percent": 70 }
+      ]
+    },
+    {
+      "category": "DevOps & Cloud",
+      "icon": "☁️",
+      "items": [
+        { "name": "Git / GitHub", "level": "Advanced", "percent": 90 },
+        { "name": "AWS (EC2, S3, Lambda)", "level": "Intermediate", "percent": 72 },
+        { "name": "IIS / IIS Express", "level": "Advanced", "percent": 88 },
+        { "name": "SVN / Perforce", "level": "Intermediate", "percent": 75 },
+        { "name": "Docker (Basic)", "level": "Beginner", "percent": 50 },
+        { "name": "Linux (Kali)", "level": "Intermediate", "percent": 65 }
+      ]
+    },
+    {
+      "category": "Security",
+      "icon": "🔒",
+      "items": [
+        { "name": "OWASP ZAP", "level": "Intermediate", "percent": 78 },
+        { "name": "Burp Suite", "level": "Intermediate", "percent": 72 },
+        { "name": "Nessus", "level": "Intermediate", "percent": 70 },
+        { "name": "SQL Injection Prevention", "level": "Advanced", "percent": 92 },
+        { "name": "XSS / RBAC / DDoS", "level": "Advanced", "percent": 88 },
+        { "name": "SSL/TLS", "level": "Advanced", "percent": 85 }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Full Stack Web Development",
+      "icon": "🌐",
+      "description": "End-to-end web application development from database design to frontend UI.",
+      "points": [
+        "ASP.NET Core MVC & Web API development",
+        "ReactJS single-page applications",
+        "RESTful API design and integration",
+        "Database design and optimization",
+        "Enterprise-grade secure applications"
+      ]
+    },
+    {
+      "title": "UI/UX Designing",
+      "icon": "🎨",
+      "description": "Modern, responsive, and accessible user interface and experience design.",
+      "points": [
+        "Responsive web design for all devices",
+        "Modern UI component libraries",
+        "User experience optimization",
+        "Brand identity and visual design",
+        "Figma to code conversion"
+      ]
+    },
+    {
+      "title": "Security Auditing",
+      "icon": "🔒",
+      "description": "Comprehensive security auditing and vulnerability assessment for web applications.",
+      "points": [
+        "SQL injection & XSS prevention",
+        "OWASP Top 10 vulnerability assessment",
+        "Penetration testing with Burp Suite",
+        "Security hardening & RBAC implementation",
+        "SSL/TLS configuration and DDoS protection"
+      ]
+    },
+    {
+      "title": "Cloud & DevOps",
+      "icon": "☁️",
+      "description": "Cloud deployment, CI/CD pipelines, and infrastructure management.",
+      "points": [
+        "AWS EC2, S3, Lambda deployment",
+        "IIS server configuration & management",
+        "Git workflows and version control",
+        "Application performance monitoring",
+        "Load balancing and scalability"
+      ]
+    },
+    {
+      "title": "Database Administration",
+      "icon": "🗄️",
+      "description": "Expert MS SQL Server database design, optimization, and administration.",
+      "points": [
+        "Complex stored procedures & functions",
+        "Query optimization and indexing",
+        "Database normalization and design",
+        "Triggers, views, and cursors",
+        "Performance tuning and reporting"
+      ]
+    },
+    {
+      "title": "Chatbot & Automation",
+      "icon": "🤖",
+      "description": "Intelligent chatbot integrations and business process automation solutions.",
+      "points": [
+        "WhatsApp & Web chatbot development",
+        "FAQ automation and guided flows",
+        "Campaign management (SMS, Email, WhatsApp)",
+        "Data visualization dashboards",
+        "AWS Lambda serverless automation"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Sthapatya Software Pvt Ltd",
+      "location": "Pune",
+      "period": "Feb 2021 – Present",
+      "logo": "",
+      "roles": [
+        {
+          "role": "Sr. Project Manager",
+          "period": "2023 – Present",
+          "project": "Chatbot Integration, Data Visualization & Campaign Services",
+          "tech": ["ReactJS", ".NET Core", "AWS Lambda", "AWS S3", "AWS EC2", "SQL Server", "Git"],
+          "description": "Led development of intelligent chatbot solutions, campaign management services, and advanced data visualization modules in the tax domain.",
+          "responsibilities": [
+            "Designed and developed WhatsApp and Web chatbot integrations for FAQ handling and user support",
+            "Implemented data visualization dashboards for collections, demands, and forecasting in the tax domain",
+            "Developed campaign services for sending bulk SMS, emails, and WhatsApp texts to users",
+            "Deployed chatbot and campaign services on AWS Cloud using Lambda, S3, and EC2",
+            "Integrated APIs with .NET Core backend for chatbot responses and campaign triggers",
+            "Led cross-functional teams for requirement gathering and implementation"
+          ]
+        },
+        {
+          "role": "Sr. Software Engineer",
+          "period": "2022 – 2023",
+          "project": "Trade Licence, Water Bill & GIS Mapping",
+          "tech": ["C#", "ASP.NET Core MVC 6.0", "Web API", "MS SQL Server", "GIS", "GIT"],
+          "description": "Developed an internet-based web application for Trade Licence and Water Bill management for all councils of Maharashtra, managing Tax, Interest, and discounts.",
+          "responsibilities": [
+            "Development of new features for Water Bill and Trade Licence modules",
+            "Led team in understanding feature requirements and implementations",
+            "Improved database performance and wrote Stored Procedures for various functionality",
+            "Improved report performance across all applications",
+            "Used GIS Drone Image to support application features and provide detailed consumer map data"
+          ]
+        },
+        {
+          "role": "Jr. Software Engineer",
+          "period": "Feb 2021 – 2022",
+          "project": "Online Property Tax Management",
+          "tech": ["C#", "ASP.NET", "ASP.NET Core", "Web API", "MS SQL Server", "GIT"],
+          "description": "Built and maintained an online Property Tax Management system accessible across all councils of Maharashtra for generating and managing property tax.",
+          "responsibilities": [
+            "Development of new features for the Property Tax module",
+            "Improved database performance and writing Stored Procedures",
+            "Integrated different types of Payment Gateways and SMS Services for Councils of Maharashtra",
+            "Bug fixing and maintenance of applications"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Pushkaraj Jyotish Karyalay",
+      "location": "Pune",
+      "period": "Mar 2024 – Present",
+      "logo": "",
+      "roles": [
+        {
+          "role": "Full-Stack Developer (Freelance)",
+          "period": "Mar 2024 – Present",
+          "project": "Astrology Website",
+          "tech": ["HTML5", "CSS3", "Bootstrap 5", "jQuery", "PHP", "MySQL"],
+          "description": "Developed an astrology and Vedic practices platform with appointment scheduling for consultations, gemstone sales, and healing services.",
+          "responsibilities": [
+            "Developed the project from scratch to live deployment using all SDLC methodologies",
+            "Purchased domain and web hosting server from Hostinger",
+            "UI/UX design implemented with modern ideas",
+            "SEO and Digital Marketing implementation"
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Pushkaraj Jyotish",
+      "type": "Web App",
+      "category": "web",
+      "image": "/assets/img/pjk.png",
+      "url": "https://pushkarajjyotishkaryalay.com",
+      "description": "A full-stack astrology and Vedic practices website with appointment scheduling, gemstone sales, and healing services. Complete SDLC from scratch to live deployment with SEO optimization.",
+      "tech": ["HTML5", "CSS3", "Bootstrap 5", "jQuery", "PHP", "MySQL"],
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Vanshavali Web App",
+      "type": "Web App",
+      "category": "web",
+      "image": "/assets/img/Vanshavali.gif",
+      "url": "#",
+      "description": "A family tree and genealogy web application to help families document and explore their heritage and family history.",
+      "tech": ["ReactJS", "Node.js", "MongoDB", "Express"],
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Kapi-AI",
+      "type": "Mobile App",
+      "category": "mobile",
+      "image": "/assets/img/kapi.png",
+      "url": "#",
+      "description": "An AI-powered mobile application leveraging machine learning capabilities to provide intelligent assistance and automation features.",
+      "tech": ["React Native", "Python", "AI/ML", "REST API"],
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Vanshavali Mobile",
+      "type": "Mobile App",
+      "category": "mobile",
+      "image": "/assets/img/Vanshavali.gif",
+      "url": "#",
+      "description": "Native mobile version of the Vanshavali family tree app, providing a seamless genealogy experience on Android and iOS.",
+      "tech": ["React Native", "MongoDB", "Node.js"],
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Property Tax Management",
+      "type": "Enterprise App",
+      "category": "enterprise",
+      "image": "/assets/img/work1.jpg",
+      "url": "#",
+      "description": "Enterprise-grade online property tax management system for all councils of Maharashtra. Handles tax generation, payment gateways, SMS services, and reports.",
+      "tech": ["C#", "ASP.NET Core", "MS SQL Server", "Payment Gateway", "Web API"],
+      "featured": true
+    },
+    {
+      "id": 6,
+      "title": "Trade Licence & GIS Mapping",
+      "type": "Enterprise App",
+      "category": "enterprise",
+      "image": "/assets/img/work2.jpg",
+      "url": "#",
+      "description": "Web application for Trade Licence and Water Bill management for Maharashtra councils with GIS Drone Image integration for consumer location mapping.",
+      "tech": ["C#", "ASP.NET Core MVC 6.0", "GIS", "MS SQL Server", "Web API"],
+      "featured": true
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "institution": "Pratibha Institute of Business Management (PIBM), Pimpri Chinchwad",
+      "university": "Savitribai Phule Pune University (SPPU)",
+      "year": "April 2021",
+      "grade": "72.20% — First Class with Distinction",
+      "icon": "🎓"
+    },
+    {
+      "degree": "Bachelor of Business Administration — Computer Applications (BBA-CA)",
+      "institution": "Pratibha College of Commerce and Computer Science (PCCCS), Chinchwad",
+      "university": "Savitribai Phule Pune University (SPPU)",
+      "year": "April 2018",
+      "grade": "64.65% — First Class",
+      "icon": "🎓"
+    },
+    {
+      "degree": "Higher Secondary Certificate (HSC)",
+      "institution": "KVS No-4, New Delhi",
+      "university": "CBSE",
+      "year": "2015",
+      "grade": "64.00%",
+      "icon": "📚"
+    },
+    {
+      "degree": "Secondary School Certificate (SSC)",
+      "institution": "KVS No-1, J&K",
+      "university": "CBSE",
+      "year": "2013",
+      "grade": "74.00%",
+      "icon": "📚"
+    }
+  ],
+  "certifications": [],
+  "contact": {
+    "email": "abhilashmahamuni011@gmail.com",
+    "whatsapp": "+91 9370769969",
+    "whatsappUrl": "https://api.whatsapp.com/send?phone=+919370769969&text=Hey there!",
+    "linkedin": "https://in.linkedin.com/in/abhilash011",
+    "linkedinHandle": "abhilash011",
+    "github": "https://github.com/AbhilashMahamuni011",
+    "location": "Pune, Maharashtra, India"
+  }
+}

@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AbhilashWorld Portfolio
 
-## Getting Started
+A modern, fast, PWA-ready portfolio website built with **Next.js 14** (App Router), TypeScript, and CSS Modules.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **PWA** — Installable on desktop and mobile as a web app
+- **JSON-driven** — Edit `src/data/portfolio.json` to update all content
+- **Dark/Light mode** — System preference + manual toggle
+- **Animated** — Framer Motion scroll animations, typing effect, floating cards
+- **Static export** — Deployable to GitHub Pages with one push
+- **Responsive** — Mobile-first, works on all screen sizes
+
+## 📝 Updating Your Content
+
+All portfolio data lives in one file:
+
+```
+src/data/portfolio.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Adding a New Project
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open `portfolio.json` and add an entry to the `projects` array:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```json
+{
+  "id": 7,
+  "title": "My New Project",
+  "type": "Web App",
+  "category": "web",
+  "image": "/assets/img/my-project.png",
+  "url": "https://myproject.com",
+  "description": "Brief description of what this project does.",
+  "tech": ["React", "Node.js", "MongoDB"],
+  "featured": true
+}
+```
 
-## Learn More
+### Adding Work Experience
 
-To learn more about Next.js, take a look at the following resources:
+Add a new company or role to the `experience` array in `portfolio.json`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Updating Skills
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Modify the `skills` array. Each category has `items` with `name`, `level`, and `percent`.
 
-## Deploy on Vercel
+## 🛠 Development
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+# Install dependencies
+npm install
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Start development server
+npm run dev
+
+# Build static export
+npm run build
+```
+
+## 🌐 GitHub Pages Deployment
+
+### First-time setup:
+1. Push this `portfolio-app/` folder contents to a GitHub repository
+2. Go to **Settings → Pages → Source → GitHub Actions**
+3. Any push to `main` branch will automatically deploy your site
+
+### If deploying to `username.github.io/repo-name` (not root):
+Edit `next.config.js` and uncomment:
+```js
+basePath: '/your-repo-name',
+```
+
+## 📧 Contact Form Setup (EmailJS)
+
+To enable the contact form to actually send emails:
+
+1. Create a free account at [emailjs.com](https://www.emailjs.com)
+2. Create a service and email template
+3. In `src/components/Contact/Contact.tsx`, uncomment the EmailJS code and replace:
+   - `YOUR_SERVICE_ID`
+   - `YOUR_TEMPLATE_ID`  
+   - `YOUR_PUBLIC_KEY`
+
+## 📁 Project Structure
+
+```
+portfolio-app/
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx         # Root layout with metadata
+│   │   ├── page.tsx           # Main page (assembles all sections)
+│   │   └── globals.css        # Design system CSS
+│   ├── components/
+│   │   ├── Navbar/
+│   │   ├── Hero/
+│   │   ├── About/
+│   │   ├── Skills/
+│   │   ├── Experience/
+│   │   ├── Services/
+│   │   ├── Projects/
+│   │   ├── Education/
+│   │   ├── Contact/
+│   │   └── Footer/
+│   └── data/
+│       └── portfolio.json     ← Edit this to update your content
+├── public/
+│   ├── assets/                # Images, PDFs, favicons
+│   └── manifest.json          # PWA manifest
+└── .github/
+    └── workflows/
+        └── deploy.yml         # GitHub Actions auto-deploy
+```
+
+---
+
+Built with ❤ by **Abhilash Mahamuni**
